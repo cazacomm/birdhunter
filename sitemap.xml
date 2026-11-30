@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://birdhunter65.fr/blog/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -213,6 +213,16 @@
     <image:image>
       <image:loc>https://birdhunter65.fr/imagesbirdhunter/bird6.jpg</image:loc>
       <image:title>Chasseur avec fusil en plein cœur des Hautes-Pyrénées</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://birdhunter65.fr/blog/decouvrir-specificites-chasse-domaine-prive-hautes-pyrenees/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://birdhunter65.fr/imagesbirdhunter/bird7.jpg</image:loc>
+      <image:title>Vue panoramique du domaine de chasse privée à Tournay avec des bois et clairières</image:title>
     </image:image>
   </url>
 </urlset>
