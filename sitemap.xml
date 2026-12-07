@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://birdhunter65.fr/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -223,6 +223,16 @@
     <image:image>
       <image:loc>https://birdhunter65.fr/imagesbirdhunter/bird7.jpg</image:loc>
       <image:title>Vue panoramique du domaine de chasse privée à Tournay avec des bois et clairières</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://birdhunter65.fr/blog/planifier-journee-chasse-famille-piemont-pyreneen/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://birdhunter65.fr/imagesbirdhunter/bird8.jpg</image:loc>
+      <image:title>Groupe familial en tenue de chasse dans une clairière du piémont pyrénéen</image:title>
     </image:image>
   </url>
 </urlset>
